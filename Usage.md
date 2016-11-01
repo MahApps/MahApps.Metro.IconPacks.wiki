@@ -98,6 +98,7 @@ You can use these MarkupExtensions for all controls with Content property which 
 
 #Properties
 These various properties can be used to do everything from assign the icon you want (`Kind`) to animating it (`Spin`):
+
 | Property | Description |
 | --- | --- |
 | `Kind` | Gets or sets the icon to display. Each IconPack has it's own icon type and an enumeration for it. |

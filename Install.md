@@ -28,4 +28,4 @@ To install the IconPacks, run the following commands in the NuGet Package Manage
   PM> Install-Package MahApps.Metro.IconPacks.Entypo
 ```
 
-Once you have the package(s) you need, hop on over to the [Usage]() page to become an `IconPacks` ninja
+Once you have the package(s) you need, hop on over to the [Usage](https://github.com/MahApps/MahApps.Metro.IconPacks/wiki/Usage) page to become an `IconPacks` ninja

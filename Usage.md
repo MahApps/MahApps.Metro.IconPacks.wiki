@@ -1,17 +1,17 @@
-#Namespaces
+# Namespaces
 First thing's first - make sure that you add the appropriate namespace according to the type of app you are building:
 
-###WPF
+### WPF
 ```xaml
 xmlns:iconPacks="http://metro.mahapps.com/winfx/xaml/iconpacks"
 ```
 
-###UWP
+### UWP
 ```xaml
 xmlns:iconPacks="using:MahApps.Metro.IconPacks"
 ```
 
-#Referencing
+# Referencing
 Now that that is out of the way, you can reference the icons in your application like so (match the syntax to the package you installed):
 
 
@@ -35,8 +35,8 @@ Now that that is out of the way, you can reference the icons in your application
 <iconPacks:PackIconEntypo Kind="EmojiHappy" />
 ```
 
-#Samples
-###WPF
+# Samples
+### WPF
 ```xaml
 <Window x:Class="IconPacksTest.App"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
@@ -51,7 +51,7 @@ Now that that is out of the way, you can reference the icons in your application
 </Window>
 ```
 
-###UWP
+### UWP
 ```xaml
 <Page x:Class="MahApps.Metro.IconPacks.Test.App.MainPage"
       xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
@@ -72,7 +72,7 @@ Now that that is out of the way, you can reference the icons in your application
 </Page>
 ```
 
-#MarkupExtension (WPF Only)
+# MarkupExtension (WPF Only)
 
 A faster way to get a Control with an Icon is to use the MarkupExtension(s).
 
@@ -96,7 +96,7 @@ You can even use a general (generic) MarkupExtension:
 
 You can use these MarkupExtensions for all controls with Content property which can accept other objects (Controls).
 
-#Properties
+# Properties
 These various properties can be used to do everything from assign the icon you want (`Kind`) to animating it (`Spin`):
 
 | Property | Description |
@@ -110,7 +110,7 @@ These various properties can be used to do everything from assign the icon you w
 | `SpinAutoReverse` | Gets or sets the AutoReverse of the spinning animation. This will also restart the spin animation and works only if `Spin` property is set to `true`. |
 | `Control.Properties` | All public properties of `Control`, e.g. `Width` and `Height` |
 
-#Styling
+# Styling
 Sometimes it's necessary to change some properties for all used IconPack controls. All controls have styles which can be use for global changes or anything else.
 
 For the `MahApps.Metro.IconPacks` you can create a custom resource dictionary (we called ours `CustomIconPacksStyles.xaml`) and add it to the `App.xaml` `ResourceDictionary.MergedDictionaries` tag.
@@ -184,6 +184,6 @@ If you use the IconPack with all included icons you can also use this resource d
 <ResourceDictionary Source="pack://application:,,,/MahApps.Metro.IconPacks;component/Themes/IconPacks.xaml" />
 ```
 
-#Strong naming
+# Strong naming
 
 If you need strong named dlls then you should use the [Strong Namer](https://github.com/dsplaisted/strongnamer) from @dsplaisted. If this doesn't work then you can clone this repository and compile your own strongly named dlls.

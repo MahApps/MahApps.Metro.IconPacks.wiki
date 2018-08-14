@@ -14,25 +14,16 @@ xmlns:iconPacks="using:MahApps.Metro.IconPacks"
 # Referencing
 Now that that is out of the way, you can reference the icons in your application like so (match the syntax to the package you installed):
 
-
 ```xaml
-<iconPacks:PackIconMaterial Kind="EmoticonCool" />
-```
-
-```xaml
-<iconPacks:PackIconFontAwesome Kind="FontAwesome" />
-```
-
-```xaml
-<iconPacks:PackIconOcticons Kind="MarkGithub" />
-```
-
-```xaml
-<iconPacks:PackIconModern Kind="ThumbsUp" />
-```
-
-```xaml
-<iconPacks:PackIconEntypo Kind="EmojiHappy" />
+<StackPanel>
+  <iconPacks:PackIconMaterial Kind="EmoticonCool" />
+  <iconPacks:PackIconMaterialLight Kind="Heart" />
+  <iconPacks:PackIconFontAwesome Kind="FontAwesomeBrands" />
+  <iconPacks:PackIconOcticons Kind="MarkGithub" />
+  <iconPacks:PackIconModern Kind="ThumbsUp" />
+  <iconPacks:PackIconEntypo Kind="EmojiHappy" />
+  <iconPacks:PackIconSimpleIcons Kind="StackOverflow" />
+</StackPanel>
 ```
 
 # Samples
@@ -66,7 +57,7 @@ Now that that is out of the way, you can reference the icons in your application
                                        Height="32"
                                        HorizontalAlignment="Center"
                                        VerticalAlignment="Center"
-                                       Kind="AddressBook" />
+                                       Kind="AddressBookRegular" />
     </Grid>
 
 </Page>
@@ -74,27 +65,45 @@ Now that that is out of the way, you can reference the icons in your application
 
 # MarkupExtension (WPF Only)
 
-A faster way to get a Control with an Icon is to use the MarkupExtension(s).
+A faster way to get a `Button` (or any other `ContentControl`) with an Icon is to use the MarkupExtension(s).
 
-Exmaple: If you want a Button with a `PackIconFontAwesome` icon, then you would do something like this:
-
-```xaml
-<Button Content="{iconPacks:PackIconFontAwesome StarOutline}" />
-```
-
-It's also possible to change some properties of the icon itself with MarkupExtension(s):
+If you want e.g. a Button with an Icon from the `PackIconFontAwesome` then you can do this one:
 
 ```xaml
-<Button Content="{iconPacks:PackIconFontAwesome Spinner, Width=32, Height=32, Spin=True}" />
+<Button Content="{iconPacks:FontAwesome StarRegular}" />
+
+<!-- or -->
+
+<Button Content="{iconPacks:FontAwesome Kind=StarRegular}" />
 ```
 
-You can even use a general (generic) MarkupExtension:
+It's also possible to change some properties of the icon itself like this:
+
+```xaml
+<Button Content="{iconPacks:FontAwesome SpinnerSolid, Width=32, Height=32, Spin=True}" />
+```
+
+It's also possible to use a general (generic) MarkupExtension:
 
 ```xaml
 <Button Content="{iconPacks:PackIcon {x:Static iconPacks:PackIconMaterialKind.Cookie}, Width=32, Height=32}" />
 ```
 
-You can use these MarkupExtensions for all controls with Content property which can accept other objects (Controls).
+### Breaking change 1.9.x -> 2.0
+
+The MarkupExtension class names had to be renamed, cause the old ones doesn't worked well with the Visual Studio Designer (#29, #30).
+
+**Before**
+
+```xaml
+<Button Content="{iconPacks:PackIconFontAwesome Kind=StarRegular}" />
+```
+
+**Now**
+
+```xaml
+<Button Content="{iconPacks:FontAwesome Kind=StarRegular}" />
+```
 
 # Properties
 These various properties can be used to do everything from assign the icon you want (`Kind`) to animating it (`Spin`):
@@ -111,9 +120,9 @@ These various properties can be used to do everything from assign the icon you w
 | `Control.Properties` | All public properties of `Control`, e.g. `Width` and `Height` |
 
 # Styling
-Sometimes it's necessary to change some properties for all used IconPack controls. All controls have styles which can be use for global changes or anything else.
+Sometimes it's necessary to change some properties for all used icon pack controls. All controls have styles which can be use for global changes or anything else.
 
-For the `MahApps.Metro.IconPacks` you can create a custom resource dictionary (we called ours `CustomIconPacksStyles.xaml`) and add it to the `App.xaml` `ResourceDictionary.MergedDictionaries` tag.
+For the `MahApps.Metro.IconPacks` you can e.g. create a custom resource dictionary (called here `CustomIconPacksStyles.xaml`) and add it to the `App.xaml` resource tag.
 
 ```xaml
 <Application x:Class="IconPacksTest.App"
@@ -144,10 +153,12 @@ Here is the resource dictionary content for all IconPacks in this sample (for `C
     <ResourceDictionary.MergedDictionaries>
         <!-- reference all necessary original resource dictionaries -->
         <ResourceDictionary Source="pack://application:,,,/MahApps.Metro.IconPacks;component/Themes/PackIconMaterial.xaml" />
+        <ResourceDictionary Source="pack://application:,,,/MahApps.Metro.IconPacks;component/Themes/PackIconMaterialLight.xaml" />
         <ResourceDictionary Source="pack://application:,,,/MahApps.Metro.IconPacks;component/Themes/PackIconFontAwesome.xaml" />
         <ResourceDictionary Source="pack://application:,,,/MahApps.Metro.IconPacks;component/Themes/PackIconOcticons.xaml" />
         <ResourceDictionary Source="pack://application:,,,/MahApps.Metro.IconPacks;component/Themes/PackIconModern.xaml" />
         <ResourceDictionary Source="pack://application:,,,/MahApps.Metro.IconPacks;component/Themes/PackIconEntypo.xaml" />
+        <ResourceDictionary Source="pack://application:,,,/MahApps.Metro.IconPacks;component/Themes/PackIconSimpleIcons.xaml" />
     </ResourceDictionary.MergedDictionaries>
 
     <!-- now make some global changes for the icon pack controls without using new keys -->
@@ -155,6 +166,11 @@ Here is the resource dictionary content for all IconPacks in this sample (for `C
     <Style TargetType="{x:Type iconPacks:PackIconMaterial}" BasedOn="{StaticResource MahApps.Metro.Styles.PackIconMaterial}">
         <Setter Property="Width" Value="32" />
         <Setter Property="Height" Value="32" />
+    </Style>
+
+    <Style TargetType="{x:Type iconPacks:PackIconMaterialLight}" BasedOn="{StaticResource MahApps.Metro.Styles.PackIconMaterialLight}">
+        <Setter Property="Width" Value="28" />
+        <Setter Property="Height" Value="28" />
     </Style>
 
     <Style TargetType="{x:Type iconPacks:PackIconFontAwesome}" BasedOn="{StaticResource MahApps.Metro.Styles.PackIconFontAwesome}">
@@ -172,6 +188,11 @@ Here is the resource dictionary content for all IconPacks in this sample (for `C
     </Style>
 
     <Style TargetType="{x:Type iconPacks:PackIconEntypo}" BasedOn="{StaticResource MahApps.Metro.Styles.PackIconEntypo}">
+        <Setter Property="VerticalAlignment" Value="Center" />
+        <Setter Property="HorizontalAlignment" Value="Center" />
+    </Style>
+
+    <Style TargetType="{x:Type iconPacks:PackIconSimpleIcons}" BasedOn="{StaticResource MahApps.Metro.Styles.PackIconSimpleIcons}">
         <Setter Property="VerticalAlignment" Value="Center" />
         <Setter Property="HorizontalAlignment" Value="Center" />
     </Style>

@@ -31,10 +31,10 @@ It's not necessary to install and use [MahApps.Metro](https://github.com/MahApps
 - [[IconPacks Browser]]
 - [[PathIcon (UWP only)]]
 - [[MarkupExtension (WPF only)]]
-- [[Breaking change 1.9.x -> 2.0]]
 - [[Extra Properties for PackIcon and PathIcon controls]]
 - [[Custom Styles for PackIcon controls]]
 - [[Strong naming]]
+- [[Breaking change 1.9.x -> 2.0|Breaking change 1.9.x 2.0]]
 
 ### Want to say thanks?
 

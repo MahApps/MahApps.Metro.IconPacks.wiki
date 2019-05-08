@@ -25,6 +25,7 @@ It's not necessary to install and use [MahApps.Metro](https://github.com/MahApps
 ### Let's get started
 
 - [[Install]]
+- [[How to build the solution]]
 - [[Usage]]
 - [[Sample (WPF, UWP)]]
 - [[IconPacks Browser]]

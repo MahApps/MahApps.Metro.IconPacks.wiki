@@ -78,6 +78,8 @@ So you can now simply use any icon from the collections with this control.
 </Window>
 ```
 
+![2019-12-16_16h09_13](https://user-images.githubusercontent.com/658431/70917916-79a22a80-201e-11ea-9194-8184bf79282e.png)
+
 ### UWP Sample
 
 ```xaml
@@ -99,3 +101,5 @@ So you can now simply use any icon from the collections with this control.
 
 </Page>
 ```
+
+![2019-12-16_16h09_38](https://user-images.githubusercontent.com/658431/70917919-7b6bee00-201e-11ea-8407-d49ee6368f65.png)

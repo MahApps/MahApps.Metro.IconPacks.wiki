@@ -9,12 +9,11 @@ It's not necessary to install and use [MahApps.Metro](https://github.com/MahApps
 - [[Install]]
   - [[NuGet Package Manager Console|Install#nuget-package-manager-console]]
   - [[NuGet Package Manager|Install#nuget-package-manager]]
-- [[Usage]] (Samples for WPF and UWP)
-- [[IconPacks Browser]]
-- [[PathIcon (UWP only)]]
-- [[MarkupExtension (WPF only)]]
-- [[Extra Properties for PackIcon and PathIcon controls]]
+- [[PackIcon|Usage]] (WPF and UWP)
+- [[PathIcon|PathIcon (UWP only)]] (UWP only)
+- [[MarkupExtensions)]]
 - [[Custom Styles for PackIcon controls]]
+- [[IconPacks Browser]]
 - [[How to build the solution]]
 - [[Strong naming]]
 - [[Breaking change 1.9.x -> 2.0|Breaking-change-1.9.x----2.0]]

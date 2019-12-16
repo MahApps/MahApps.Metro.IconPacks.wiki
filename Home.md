@@ -11,7 +11,7 @@ It's not necessary to install and use [MahApps.Metro](https://github.com/MahApps
   - [[NuGet Package Manager|Install#nuget-package-manager]]
 - [[PackIcon|Usage]] (WPF and UWP)
 - [[PathIcon|PathIcon (UWP only)]] (UWP only)
-- [[MarkupExtensions)]]
+- [[MarkupExtensions]]
 - [[Custom Styles for PackIcon controls]]
 - [[IconPacks Browser]]
 - [[How to build the solution]]

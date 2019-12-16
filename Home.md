@@ -7,6 +7,8 @@ It's not necessary to install and use [MahApps.Metro](https://github.com/MahApps
 ### Let's get started
 
 - [[Install]]
+  - [[NuGet Package Manager Console|Install#nuget-package-manager-console]]
+  - [[NuGet Package Manager|Install#nuget-package-manager]]
 - [[Usage]] (Samples for WPF and UWP)
 - [[IconPacks Browser]]
 - [[PathIcon (UWP only)]]

@@ -1,4 +1,6 @@
 * [[Install]]
+  - [[NuGet Package Manager Console|Install#nuget-package-manager-console]]
+  - [[NuGet Package Manager|Install#nuget-package-manager]]
 * [[Usage]] (Samples for WPF and UWP)
 * [[IconPacks Browser]]
 * [[PathIcon (UWP only)]]

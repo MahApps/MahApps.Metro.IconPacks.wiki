@@ -1,5 +1,21 @@
 If you want all icons together then just [[install|Install]] the `MahApps.Metro.IconPacks` NuGet package, or one of the separate NuGet packages.
 
+### Namespace
+
+The `Xaml` namespace for all is:
+
+```xaml
+xmlns:iconPacks="http://metro.mahapps.com/winfx/xaml/iconpacks"
+```
+
+and for the `UWP`:
+
+```xaml
+xmlns:iconPacks="using:MahApps.Metro.IconPacks"
+```
+
+### PackIcon controls
+
 ```xaml
 <StackPanel>
   <iconPacks:PackIconBoxIcons Kind="LogosApple" />
@@ -24,19 +40,25 @@ If you want all icons together then just [[install|Install]] the `MahApps.Metro.
   <iconPacks:PackIconZondicons Kind="Anchor" />
 ```
 
-### Namespace
+### PackIconControl (WPF only)
 
-The `Xaml` namespace for all is:
+There is also a common PackIconControl for all IconPacks (WPF only) available. This control comes only together with the [MahApps.Metro.IconPacks](https://www.nuget.org/packages/MahApps.Metro.IconPacks/).
 
-```xaml
-xmlns:iconPacks="http://metro.mahapps.com/winfx/xaml/iconpacks"
-```
-
-and for the `UWP`:
+So you can now simply use any icon from the collections with this control.
 
 ```xaml
-xmlns:iconPacks="using:MahApps.Metro.IconPacks"
+<iconPacks:PackIconControl Kind="{x:Static iconPacks:PackIconBoxIconsKind.LogosAirbnb}"
+                           Width="24"
+                           Height="24" />
 ```
+![2019-12-16_16h01_40](https://user-images.githubusercontent.com/658431/70917336-6cd10700-201d-11ea-83f0-bd5cfd65c665.png)
+
+```xaml
+<iconPacks:PackIconControl Kind="{x:Static iconPacks:PackIconMaterialKind.AccessPoint}"
+                           Width="24"
+                           Height="24" />
+```
+![2019-12-16_16h03_48](https://user-images.githubusercontent.com/658431/70917473-b28dcf80-201d-11ea-9855-b78701da12d1.png)
 
 ### WPF Sample
 
@@ -48,7 +70,9 @@ xmlns:iconPacks="using:MahApps.Metro.IconPacks"
         Title="IconPacks" Height="300" Width="300">
 
    <Grid>
-     <iconPacks:PackIconMaterial Kind="EmoticonCool" VerticalAlignment="Center" HorizontalAlignment="Center" />
+     <iconPacks:PackIconMaterial Kind="EmoticonCool"
+                                 VerticalAlignment="Center"
+                                 HorizontalAlignment="Center" />
    </Grid>
 
 </Window>

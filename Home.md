@@ -7,8 +7,7 @@ It's not necessary to install and use [MahApps.Metro](https://github.com/MahApps
 ### Let's get started
 
 - [[Install]]
-- [[Usage]]
-- [[Sample (WPF, UWP)]]
+- [[Usage]] (Samples for WPF and UWP)
 - [[IconPacks Browser]]
 - [[PathIcon (UWP only)]]
 - [[MarkupExtension (WPF only)]]

@@ -1,4 +1,4 @@
-The MarkupExtension class names had to be renamed, cause the old ones doesn't worked well with the Visual Studio Designer (#29, #30).
+The MarkupExtension class names had to be renamed, because the old ones doesn't worked well with the Visual Studio Designer (#29, #30).
 
 **Before**
 

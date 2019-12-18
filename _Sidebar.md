@@ -4,7 +4,7 @@
 * [[PackIcon|Usage]] (WPF and UWP)
 * [[PathIcon|PathIcon (UWP only)]] (UWP only)
 * [[MarkupExtensions]]
-* [[Custom Styles for PackIcon controls]]
+* [[Customizing styles for the PackIcon control]]
 * [[IconPacks Browser]]
 * [[How to build the solution]]
 * [[IconPacks Browser]]

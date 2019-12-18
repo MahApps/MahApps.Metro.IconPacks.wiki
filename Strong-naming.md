@@ -1,4 +1,4 @@
-### Strong naming: Now
+### Strong naming
 
 All packages of MahApps.Metro.IconPacks are now strong-named again.
 

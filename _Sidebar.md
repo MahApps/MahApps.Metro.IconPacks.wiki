@@ -8,7 +8,6 @@
 * [[Properties]]
 * [[Customizing styles for the PackIcon control]]
 * [[IconPacks Browser]]
-* [[IconPacks Browser]]
 * [[How to build the solution]]
 * [[Strong naming]]
 * [[Breaking change 1.9.x -> 2.0|Breaking-change-1.9.x----2.0]]

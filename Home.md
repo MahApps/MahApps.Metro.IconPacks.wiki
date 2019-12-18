@@ -16,6 +16,8 @@ It's not necessary to install and use [MahApps.Metro](https://github.com/MahApps
   - [[WPF and UWP Sample|Usage#wpf-sample]]
 - [[PathIcon|PathIcon (UWP only)]] (UWP only)
 - [[MarkupExtensions]]
+  - [[PackIcon MarkupExtensions|MarkupExtensions#packicon-markupextensions-wpf-and-uwp]] (WPF and UWP)
+  - [[PackIcon Image MarkupExtensions|MarkupExtensions#packicon-image-markupextensions-only-wpf]] (only WPF)
 - [[Custom Styles for PackIcon controls]]
 - [[IconPacks Browser]]
 - [[How to build the solution]]

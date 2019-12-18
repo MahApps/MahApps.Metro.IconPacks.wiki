@@ -18,6 +18,7 @@ It's not necessary to install and use [MahApps.Metro](https://github.com/MahApps
 - [[MarkupExtensions]]
   - [[PackIcon MarkupExtensions|MarkupExtensions#packicon-markupextensions-wpf-and-uwp]] (WPF and UWP)
   - [[PackIcon Image MarkupExtensions|MarkupExtensions#packicon-image-markupextensions-only-wpf]] (only WPF)
+- [[ImageConverter]] (only WPF)
 - [[Custom Styles for PackIcon controls]]
 - [[IconPacks Browser]]
 - [[How to build the solution]]

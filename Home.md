@@ -23,7 +23,6 @@ It's not necessary to install and use [MahApps.Metro](https://github.com/MahApps
 - [[IconPacks Browser]]
 - [[How to build the solution]]
 - [[Strong naming]]
-- [[Breaking change 1.9.x -> 2.0|Breaking-change-1.9.x----2.0]]
 
 ### Want to say thanks?
 

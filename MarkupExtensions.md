@@ -51,7 +51,7 @@ It's also possible to use some properties of the MarkupExtension like this:
 
 ### Genral (generic) MarkupExtension (only WPF)
 
-There is also a general (generic) MarkupExtension available (only WPF). With this MarkupExtension you can use any IconPack enumeration.
+There is also a general (generic) MarkupExtension available (only WPF). With this MarkupExtension you can use any IconPack enumeration. This MarkupExtension is only available with the [MahApps.Metro.IconPacks](https://www.nuget.org/packages/MahApps.Metro.IconPacks/) NuGet package.
 
 ```xaml
 <Button Content="{iconPacks:PackIcon {x:Static iconPacks:PackIconMaterialKind.Cookie}, Width=32, Height=32}" />
@@ -100,7 +100,7 @@ It's possible to use all icons for as an ImageSource with the PackIcon image Mar
 
 ### PackIcon Image general (generic) MarkupExtensions (only WPF)
 
-In addition, there is also a general (generic) MarkupExtension available.
+In addition, there is also a general (generic) MarkupExtension available. This MarkupExtension is only available with the [MahApps.Metro.IconPacks](https://www.nuget.org/packages/MahApps.Metro.IconPacks/) NuGet package.
 
 ```xaml
 <Image Source="{iconPacks:PackIconImage Kind={x:Static iconPacks:PackIconMaterialKind.Cookie}}" />

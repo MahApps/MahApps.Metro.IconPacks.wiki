@@ -47,7 +47,7 @@ The `PackIcon` controls are the main featured controls to use an icon in a simpl
 
 ### PackIconControl (WPF only)
 
-There is also a common PackIconControl for all IconPacks available (WPF only). This control comes only together with the [MahApps.Metro.IconPacks](https://www.nuget.org/packages/MahApps.Metro.IconPacks/).
+There is also a common PackIconControl for all IconPacks available (WPF only). This control is only available with the [MahApps.Metro.IconPacks](https://www.nuget.org/packages/MahApps.Metro.IconPacks/) NuGet package.
 
 So you can now simply use any icon from the collections with this control.
 

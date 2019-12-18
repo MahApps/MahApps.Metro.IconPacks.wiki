@@ -20,6 +20,11 @@ It's not necessary to install and use [MahApps.Metro](https://github.com/MahApps
   - [[PackIcon Image MarkupExtensions|MarkupExtensions#packicon-image-markupextensions-only-wpf]] (only WPF)
 - [[ImageConverter]] (only WPF)
 - [[Properties]]
+  - [[PackIcon control|Properties#packicon-control-properties]]
+  - [[PathIcon control|Properties#pathicon-control-properties]]
+  - [[PackIcon MarkupExtension|Properties#packicon-markupextension-properties]]
+  - [[PackIcon image MarkupExtension|Properties#packicon-image-markupextension-properties]]
+  - [[PackIcon image converter|Properties#packicon-image-converter-properties]]
 - [[Customizing styles for the PackIcon control]]
 - [[IconPacks Browser]]
 - [[How to build the solution]]

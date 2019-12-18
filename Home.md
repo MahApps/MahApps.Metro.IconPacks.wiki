@@ -12,7 +12,7 @@ It's not necessary to install and use [MahApps.Metro](https://github.com/MahApps
 - [[PackIcon|Usage]] (WPF and UWP)
   - [[Namespace|Usage#namespace]]
   - [[PackIcon controls|Usage#packicon-controls]]
-  - [[PackIconControl (WPF only)|Usage#packiconcontrol-wpf-only]]
+  - [[PackIconControl|Usage#packiconcontrol-wpf-only]] (WPF only)
   - [[WPF and UWP Sample|Usage#wpf-sample]]
 - [[PathIcon|PathIcon (UWP only)]] (UWP only)
 - [[MarkupExtensions]]

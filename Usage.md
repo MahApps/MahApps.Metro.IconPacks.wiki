@@ -1,4 +1,4 @@
-If you want all icons together then just [[install|Install]] the `MahApps.Metro.IconPacks` NuGet package, or one of the separate NuGet packages.
+If you want to use all icons together then just [[install|Install]] the `MahApps.Metro.IconPacks` NuGet package, or one of the separate NuGet packages.
 
 ### Namespace
 
@@ -16,33 +16,38 @@ xmlns:iconPacks="using:MahApps.Metro.IconPacks"
 
 ### PackIcon controls
 
+The `PackIcon` controls are the main featured controls to use an icon in a simple way.
+
 ```xaml
-<StackPanel>
-  <iconPacks:PackIconBoxIcons Kind="LogosApple" />
-  <iconPacks:PackIconEntypo Kind="Adjust" />
-  <iconPacks:PackIconEvaIcons Kind="AlertTriangleOutline" />
-  <iconPacks:PackIconFeatherIcons Kind="AlertTriangle" />
-  <iconPacks:PackIconFontAwesome Kind="AddressBookRegular" />
-  <iconPacks:PackIconIonicons Kind="AnalyticsiOS" />
-  <iconPacks:PackIconJamIcons Kind="Anchor" />
-  <iconPacks:PackIconMaterial Kind="AccessPoint" />
-  <iconPacks:PackIconMaterialDesign Kind="AccessAlarm" />
-  <iconPacks:PackIconMaterialLight Kind="Alarm" />
-  <iconPacks:PackIconMicrons Kind="Audio" />
-  <iconPacks:PackIconModern Kind="Alert" />
-  <iconPacks:PackIconOcticons Kind="Archive" />
-  <iconPacks:PackIconPicolIcons Kind="Accept" />
-  <iconPacks:PackIconRPGAwesome Kind="AlienFire" />
-  <iconPacks:PackIconSimpleIcons Kind="AdobeCreativeCloud" />
-  <iconPacks:PackIconTypicons Kind="Anchor" />
-  <iconPacks:PackIconUnicons Kind="AccessibleIconAlt" />
-  <iconPacks:PackIconWeatherIcons Kind="DayCloudy" />
-  <iconPacks:PackIconZondicons Kind="Anchor" />
+<StackPanel Orientation="Horizontal">
+    <iconPacks:PackIconBoxIcons Kind="LogosApple" />
+    <iconPacks:PackIconEntypo Kind="Adjust" />
+    <iconPacks:PackIconEvaIcons Kind="AlertTriangleOutline" />
+    <iconPacks:PackIconFeatherIcons Kind="AlertTriangle" />
+    <iconPacks:PackIconFontAwesome Kind="AddressBookRegular" />
+    <iconPacks:PackIconIonicons Kind="AnalyticsiOS" />
+    <iconPacks:PackIconJamIcons Kind="Anchor" />
+    <iconPacks:PackIconMaterial Kind="AccessPoint" />
+    <iconPacks:PackIconMaterialDesign Kind="AccessAlarm" />
+    <iconPacks:PackIconMaterialLight Kind="Alarm" />
+    <iconPacks:PackIconMicrons Kind="Audio" />
+    <iconPacks:PackIconModern Kind="Alert" />
+    <iconPacks:PackIconOcticons Kind="Archive" />
+    <iconPacks:PackIconPicolIcons Kind="Accept" />
+    <iconPacks:PackIconRPGAwesome Kind="AlienFire" />
+    <iconPacks:PackIconSimpleIcons Kind="AdobeCreativeCloud" />
+    <iconPacks:PackIconTypicons Kind="Anchor" />
+    <iconPacks:PackIconUnicons Kind="AccessibleIconAlt" />
+    <iconPacks:PackIconWeatherIcons Kind="DayCloudy" />
+    <iconPacks:PackIconZondicons Kind="Anchor" />
+</StackPanel>
 ```
+
+![2019-12-18_09h20_23](https://user-images.githubusercontent.com/658431/71068742-a28a0300-2177-11ea-93d8-4d481079739e.png)
 
 ### PackIconControl (WPF only)
 
-There is also a common PackIconControl for all IconPacks (WPF only) available. This control comes only together with the [MahApps.Metro.IconPacks](https://www.nuget.org/packages/MahApps.Metro.IconPacks/).
+There is also a common PackIconControl for all IconPacks available (WPF only). This control comes only together with the [MahApps.Metro.IconPacks](https://www.nuget.org/packages/MahApps.Metro.IconPacks/).
 
 So you can now simply use any icon from the collections with this control.
 

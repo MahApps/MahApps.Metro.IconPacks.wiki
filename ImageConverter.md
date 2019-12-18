@@ -55,7 +55,7 @@ The PackIcon image converters can be used to convert a PackIcon enumeration kind
 
 ### General (generic) ImageConverter (only WPF)
 
-The general (generic) `PackIconKindToImageConverter` can be used for all PackIcon enumeration kinds. This converter comes only together with the [MahApps.Metro.IconPacks](https://www.nuget.org/packages/MahApps.Metro.IconPacks/) NuGet package.
+The general (generic) `PackIconKindToImageConverter` can be used for all PackIcon enumeration kinds. This converter is only available with the [MahApps.Metro.IconPacks](https://www.nuget.org/packages/MahApps.Metro.IconPacks/) NuGet package.
 
 ```xaml
 <Image VerticalAlignment="Center"

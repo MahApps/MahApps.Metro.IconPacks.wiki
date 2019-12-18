@@ -1,4 +1,4 @@
-### MarkupExtensions (WPF and UWP)
+### PackIcon MarkupExtensions (WPF and UWP)
 
 A faster way to get an Icon for any `ContentControl` is to use the PackIcon `MarkupExtension`(s).
 
@@ -58,3 +58,50 @@ There is also a general (generic) MarkupExtension available (only WPF). With thi
 ```
 
 ![2019-12-18_10h49_23](https://user-images.githubusercontent.com/658431/71075283-1205ef80-2184-11ea-851e-bf85de70f29d.png)
+
+### PackIcon Image MarkupExtensions (only WPF)
+
+It's possible to use all icons for as an ImageSource with the PackIcon image MarkupExtension.
+
+```xaml
+<StackPanel Orientation="Horizontal">
+    <StackPanel.Resources>
+        <Style TargetType="Image">
+            <Setter Property="Margin" Value="1" />
+            <Setter Property="Width" Value="16" />
+            <Setter Property="HorizontalAlignment" Value="Center" />
+            <Setter Property="VerticalAlignment" Value="Center" />
+        </Style>
+    </StackPanel.Resources>
+    <Image Source="{iconPacks:BoxIconsImage Kind=LogosApple}" />
+    <Image Source="{iconPacks:EntypoImage Kind=Adjust}" />
+    <Image Source="{iconPacks:EvaIconsImage Kind=AlertTriangleOutline}" />
+    <Image Source="{iconPacks:FeatherIconsImage Kind=AlertTriangle}" />
+    <Image Source="{iconPacks:FontAwesomeImage Kind=AddressBookRegular}" />
+    <Image Source="{iconPacks:IoniconsImage Kind=AnalyticsiOS}" />
+    <Image Source="{iconPacks:JamIconsImage Kind=Anchor}" />
+    <Image Source="{iconPacks:MaterialImage Kind=AccessPoint}" />
+    <Image Source="{iconPacks:MaterialDesignImage Kind=AccessAlarm}" />
+    <Image Source="{iconPacks:MaterialLightImage Kind=Alarm}" />
+    <Image Source="{iconPacks:MicronsImage Kind=Audio}" />
+    <Image Source="{iconPacks:ModernImage Kind=Alert}" />
+    <Image Source="{iconPacks:OcticonsImage Kind=Archive}" />
+    <Image Source="{iconPacks:PicolIconsImage Kind=Accept}" />
+    <Image Source="{iconPacks:RPGAwesomeImage Kind=AlienFire}" />
+    <Image Source="{iconPacks:SimpleIconsImage Kind=AdobeCreativeCloud}" />
+    <Image Source="{iconPacks:TypiconsImage Kind=Anchor}" />
+    <Image Source="{iconPacks:UniconsImage Kind=AccessibleIconAlt}" />
+    <Image Source="{iconPacks:WeatherIconsImage Kind=DayCloudy}" />
+    <Image Source="{iconPacks:ZondiconsImage Kind=Anchor}" />
+</StackPanel>
+```
+
+![2019-12-18_11h04_59](https://user-images.githubusercontent.com/658431/71076582-3ebb0680-2186-11ea-99f3-706302d95890.png)
+
+And in addition, there is also a general (generic) MarkupExtension available.
+
+```xaml
+<Image Source="{iconPacks:PackIconImage Kind={x:Static iconPacks:PackIconMaterialKind.Cookie}}" />
+```
+
+![2019-12-18_11h09_56](https://user-images.githubusercontent.com/658431/71077049-fc45f980-2186-11ea-85e4-1966ef9a8ec8.png)

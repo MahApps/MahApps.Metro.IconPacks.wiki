@@ -98,7 +98,9 @@ It's possible to use all icons for as an ImageSource with the PackIcon image Mar
 
 ![2019-12-18_11h04_59](https://user-images.githubusercontent.com/658431/71076582-3ebb0680-2186-11ea-99f3-706302d95890.png)
 
-And in addition, there is also a general (generic) MarkupExtension available.
+### PackIcon Image general (generic) MarkupExtensions (only WPF)
+
+In addition, there is also a general (generic) MarkupExtension available.
 
 ```xaml
 <Image Source="{iconPacks:PackIconImage Kind={x:Static iconPacks:PackIconMaterialKind.Cookie}}" />

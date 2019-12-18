@@ -5,6 +5,7 @@
 * [[PathIcon|PathIcon (UWP only)]] (UWP only)
 * [[MarkupExtensions]]
 * [[ImageConverter]] (only WPF)
+* [[Properties]]
 * [[Customizing styles for the PackIcon control]]
 * [[IconPacks Browser]]
 * [[IconPacks Browser]]

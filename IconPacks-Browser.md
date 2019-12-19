@@ -29,3 +29,5 @@ You can search in every IconPacks collection for an icon and can copy it then as
 **Download**
 
 The latest version of the browser is available at the [release page](https://github.com/MahApps/MahApps.Metro.IconPacks/releases/latest). 
+
+![2019-12-19_10h38_30](https://user-images.githubusercontent.com/658431/71162552-b69f3480-224b-11ea-86fc-376eb9e376da.png)

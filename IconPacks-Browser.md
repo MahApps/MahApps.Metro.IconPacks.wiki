@@ -15,7 +15,7 @@ You can search in every IconPacks collection for an icon and can copy it then as
 ![2019-12-16_11h04_52](https://user-images.githubusercontent.com/658431/70898281-a7727980-1ff4-11ea-8298-cfdb539ec184.png)
 
 ```xaml
-{iconPacks:PackIconOcticons Kind=Bug}
+{iconPacks:Octicons Kind=Bug}
 ```
 
 **Copy as PathIcon control (only UWP)**

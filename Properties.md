@@ -2,6 +2,7 @@
 
 | Property                                 | Description                              | Default |
 |------------------------------------------|------------------------------------------|---------|
+| Foreground                               | Gets or sets a brush that describes the color of the icon itself. |
 | Kind                                     | Gets or sets the icon to display.        |         |
 | Data (string)                            | Gets the path data for the current icon kind. |         |
 | Flip (PackIconFlipOrientation)           | Gets or sets the flip orientation.       | Normal  |
@@ -15,6 +16,7 @@
 
 | Property                                 | Description                              | Default |
 |------------------------------------------|------------------------------------------|---------|
+| Foreground                               | Gets or sets a brush that describes the color of the icon itself. |
 | Kind                                     | Gets or sets the icon to display.        |         |
 | Flip (PackIconFlipOrientation)           | Gets or sets the flip orientation.       | Normal  |
 | RotationAngle (double)                   | Gets or sets the rotation (angle).       | 0d      |

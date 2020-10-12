@@ -34,4 +34,4 @@ It's not necessary to install and use [MahApps.Metro](https://github.com/MahApps
 
 This framework is free and can be used for free, open source and commercial applications. It's tested and contributed by many people... So mainly hit the :star: button, that's all... thx :squirrel: (:dollar:, :euro:, :beer: or some other gifts are also being accepted...).
 
-![iconbrowserfinal](https://github.com/MahApps/MahApps.Metro.IconPacks/blob/dev/resources/iconpacks_latest.gif)
+![iconbrowserfinal](https://github.com/MahApps/MahApps.Metro.IconPacks/blob/develop/resources/iconpacks_latest.gif)

@@ -1,6 +1,7 @@
 * [[Install]]
   - [[NuGet Package Manager Console|Install#nuget-package-manager-console]]
   - [[NuGet Package Manager|Install#nuget-package-manager]]
+  - [[Troubleshooting|Install#troubleshooting]]
 * [[PackIcon|Usage]] (WPF and UWP)
 * [[PathIcon|PathIcon (UWP only)]] (UWP only)
 * [[MarkupExtensions]]

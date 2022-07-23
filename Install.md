@@ -96,3 +96,11 @@ It's also possible to install the NuGet packages via NuGet Package Manager.
 ![2019-12-16_15h15_25](https://user-images.githubusercontent.com/658431/70913753-e7e2ef00-2016-11ea-937a-646074e41593.png)
 
 ![2019-12-16_15h10_22](https://user-images.githubusercontent.com/658431/70913668-c550d600-2016-11ea-8e4b-556ec985e1c8.png)
+
+### Troubleshooting
+
+#### "Could not load file or assembly"
+
+If you encounter this error right after installing the NuGet Package, building your solution should fix it.
+
+![2022-07-23_15h06_10](https://user-images.githubusercontent.com/28761304/180606234-b17b38e7-3de3-4826-b168-0846b54007d9.png)

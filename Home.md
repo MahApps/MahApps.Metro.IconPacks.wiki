@@ -9,6 +9,7 @@ It's not necessary to install and use [MahApps.Metro](https://github.com/MahApps
 - [[Install]]
   - [[NuGet Package Manager Console|Install#nuget-package-manager-console]]
   - [[NuGet Package Manager|Install#nuget-package-manager]]
+  - [[Troubleshooting|Install#troubleshooting]]
 - [[PackIcon|Usage]] (WPF and UWP)
   - [[Namespace|Usage#namespace]]
   - [[PackIcon controls|Usage#packicon-controls]]

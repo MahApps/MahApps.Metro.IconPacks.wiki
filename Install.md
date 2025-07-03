@@ -1,106 +1,146 @@
-### NuGet Package Manager Console
+# Installing MahApps.Metro.IconPacks
 
-To install the IconPacks, run the following command in the NuGet Package Manager Console.
+MahApps.Metro.IconPacks provides a wide selection of icon packs for WPF and UWP. You can install all icon packs at once, or just the ones you need to keep your app lightweight.
 
-**You can install all icons via** [MahApps.Metro.IconPacks](https://www.nuget.org/packages/MahApps.Metro.IconPacks/)
-```powershell
-PM> Install-Package MahApps.Metro.IconPacks
-```
+---
 
-**If size is a concern then you can install only the icons that you need.**
-- [MahApps.Metro.IconPacks.BoxIcons](https://www.nuget.org/packages/MahApps.Metro.IconPacks.BoxIcons/)
+## Types of Installation
+
+There are two main ways to install icon packs:
+
+- **All-in-one:** Installs every icon pack (easy, but increases app size).
+- **Selective:** Installs only the icon packs you want (recommended for most users).
+
+---
+
+## 1. All-in-one: Install Every Icon Pack
+
+If you want access to all available icon packs, install the main meta-package:
+
+**Using NuGet Package Manager Console:**
 ```powershell
-PM> Install-Package MahApps.Metro.IconPacks.BoxIcons
-```
-- [MahApps.Metro.IconPacks.Entypo](https://www.nuget.org/packages/MahApps.Metro.IconPacks.Entypo/)
-```powershell
-PM> Install-Package MahApps.Metro.IconPacks.Entypo
-```
-- [MahApps.Metro.IconPacks.EvaIcons](https://www.nuget.org/packages/MahApps.Metro.IconPacks.EvaIcons/)
-```powershell
-PM> Install-Package MahApps.Metro.IconPacks.EvaIcons
-```
-- [MahApps.Metro.IconPacks.FeatherIcons](https://www.nuget.org/packages/MahApps.Metro.IconPacks.FeatherIcons/)
-```powershell
-PM> Install-Package MahApps.Metro.IconPacks.FeatherIcons
-```
-- [MahApps.Metro.IconPacks.FontAwesome](https://www.nuget.org/packages/MahApps.Metro.IconPacks.FontAwesome/)
-```powershell
-PM> Install-Package MahApps.Metro.IconPacks.FontAwesome
-```
-- [MahApps.Metro.IconPacks.Ionicons](https://www.nuget.org/packages/MahApps.Metro.IconPacks.Ionicons/)
-```powershell
-PM> Install-Package MahApps.Metro.IconPacks.Ionicons
-```
-- [MahApps.Metro.IconPacks.JamIcons](https://www.nuget.org/packages/MahApps.Metro.IconPacks.JamIcons/)
-```powershell
-PM> Install-Package MahApps.Metro.IconPacks.JamIcons
-```
-- [MahApps.Metro.IconPacks.Material](https://www.nuget.org/packages/MahApps.Metro.IconPacks.Material/)
-```powershell
-PM> Install-Package MahApps.Metro.IconPacks.Material
-```
-- [MahApps.Metro.IconPacks.MaterialDesign](https://www.nuget.org/packages/MahApps.Metro.IconPacks.MaterialDesign/)
-```powershell
-PM> Install-Package MahApps.Metro.IconPacks.MaterialDesign
-```
-- [MahApps.Metro.IconPacks.MaterialLight](https://www.nuget.org/packages/MahApps.Metro.IconPacks.MaterialLight/)
-```powershell
-PM> Install-Package MahApps.Metro.IconPacks.MaterialLight
-```
-- [MahApps.Metro.IconPacks.Microns](https://www.nuget.org/packages/MahApps.Metro.IconPacks.Microns/)
-```powershell
-PM> Install-Package MahApps.Metro.IconPacks.Microns
-```
-- [MahApps.Metro.IconPacks.Modern](https://www.nuget.org/packages/MahApps.Metro.IconPacks.Modern/)
-```powershell
-PM> Install-Package MahApps.Metro.IconPacks.Modern
-```
-- [MahApps.Metro.IconPacks.Octicons](https://www.nuget.org/packages/MahApps.Metro.IconPacks.Octicons/)
-```powershell
-PM> Install-Package MahApps.Metro.IconPacks.Octicons
-```
-- [MahApps.Metro.IconPacks.PicolIcons](https://www.nuget.org/packages/MahApps.Metro.IconPacks.PicolIcons/)
-```powershell
-PM> Install-Package MahApps.Metro.IconPacks.PicolIcons
-```
-- [MahApps.Metro.IconPacks.RPGAwesome](https://www.nuget.org/packages/MahApps.Metro.IconPacks.RPGAwesome/)
-```powershell
-PM> Install-Package MahApps.Metro.IconPacks.RPGAwesome
-```
-- [MahApps.Metro.IconPacks.SimpleIcons](https://www.nuget.org/packages/MahApps.Metro.IconPacks.SimpleIcons/)
-```powershell
-PM> Install-Package MahApps.Metro.IconPacks.SimpleIcons
-```
-- [MahApps.Metro.IconPacks.Typicons](https://www.nuget.org/packages/MahApps.Metro.IconPacks.Typicons/)
-```powershell
-PM> Install-Package MahApps.Metro.IconPacks.Typicons
-```
-- [MahApps.Metro.IconPacks.Unicons](https://www.nuget.org/packages/MahApps.Metro.IconPacks.Unicons/)
-```powershell
-PM> Install-Package MahApps.Metro.IconPacks.Unicons
-```
-- [MahApps.Metro.IconPacks.WeatherIcons](https://www.nuget.org/packages/MahApps.Metro.IconPacks.WeatherIcons/)
-```powershell
-PM> Install-Package MahApps.Metro.IconPacks.WeatherIcons
-```
-- [MahApps.Metro.IconPacks.Zondicons](https://www.nuget.org/packages/MahApps.Metro.IconPacks.Zondicons/)
-```powershell
-PM> Install-Package MahApps.Metro.IconPacks.Zondicons
+Install-Package MahApps.Metro.IconPacks
 ```
 
-### NuGet Package Manager
+- Adds all icon packs as dependencies.
+- **Best for**: Prototyping or if you need most icon sets.
+- **Note**: This may increase your application size significantly.
 
-It's also possible to install the NuGet packages via NuGet Package Manager.
+**Using Visual Studio GUI:**
 
-![](https://user-images.githubusercontent.com/658431/70913753-e7e2ef00-2016-11ea-937a-646074e41593.png)
+1. Right-click your project in Solution Explorer and select **Manage NuGet Packages...**
+2. Go to the **Browse** tab.
+3. Search for `MahApps.Metro.IconPacks`.
+4. Select the package and click **Install**.
 
-![](https://user-images.githubusercontent.com/658431/70913668-c550d600-2016-11ea-8e4b-556ec985e1c8.png)
+---
 
-### Troubleshooting
+## 2. Selective: Install Only What You Need (Recommended)
 
-#### "Could not load file or assembly"
+This approach keeps your app size minimal by adding only the icon packs you actually use.
 
-If you encounter this error right after installing the NuGet Package, building your solution should fix it.
+### a) Install the Core Library
 
-![](https://user-images.githubusercontent.com/28761304/180606234-b17b38e7-3de3-4826-b168-0846b54007d9.png)
+**Console:**
+```powershell
+Install-Package MahApps.Metro.IconPacks.Core
+```
+
+**GUI:**
+1. Open **Manage NuGet Packages...**
+2. Search for `MahApps.Metro.IconPacks.Core` and install it.
+
+### b) Install Specific Icon Packs
+
+Add only the icon packs you need. For example, to install Material and FontAwesome:
+
+**Console:**
+```powershell
+Install-Package MahApps.Metro.IconPacks.Material
+Install-Package MahApps.Metro.IconPacks.FontAwesome
+```
+
+**GUI:**
+1. Open **Manage NuGet Packages...**
+2. Search for each specific icon pack (e.g., `MahApps.Metro.IconPacks.Material`).
+3. Click **Install** for each.
+
+**List of Available Icon Packs:**
+
+| Pack Name             | NuGet Package Name                                    |
+|-----------------------|------------------------------------------------------|
+| BoxIcons              | MahApps.Metro.IconPacks.BoxIcons                     |
+| Entypo                | MahApps.Metro.IconPacks.Entypo                       |
+| EvaIcons              | MahApps.Metro.IconPacks.EvaIcons                     |
+| FeatherIcons          | MahApps.Metro.IconPacks.FeatherIcons                 |
+| FontAwesome           | MahApps.Metro.IconPacks.FontAwesome                  |
+| Ionicons              | MahApps.Metro.IconPacks.Ionicons                     |
+| JamIcons              | MahApps.Metro.IconPacks.JamIcons                     |
+| Material              | MahApps.Metro.IconPacks.Material                     |
+| MaterialDesign        | MahApps.Metro.IconPacks.MaterialDesign               |
+| MaterialLight         | MahApps.Metro.IconPacks.MaterialLight                |
+| Microns               | MahApps.Metro.IconPacks.Microns                      |
+| Modern                | MahApps.Metro.IconPacks.Modern                       |
+| Octicons              | MahApps.Metro.IconPacks.Octicons                     |
+| PicolIcons            | MahApps.Metro.IconPacks.PicolIcons                   |
+| RPGAwesome            | MahApps.Metro.IconPacks.RPGAwesome                   |
+| SimpleIcons           | MahApps.Metro.IconPacks.SimpleIcons                  |
+| Typicons              | MahApps.Metro.IconPacks.Typicons                     |
+| Unicons               | MahApps.Metro.IconPacks.Unicons                      |
+| WeatherIcons          | MahApps.Metro.IconPacks.WeatherIcons                 |
+| Zondicons             | MahApps.Metro.IconPacks.Zondicons                    |
+
+*Repeat the install steps for each pack you want to include.*
+
+---
+
+## 3. GUI Installation: Step-by-Step
+
+1. **Right-click your project** in Solution Explorer and select **Manage NuGet Packages...**
+2. Go to the **Browse** tab.
+3. **Search for** either:
+   - `MahApps.Metro.IconPacks` (for all icon packs)
+   - or a specific pack name (e.g., `MahApps.Metro.IconPacks.Material`)
+4. **Select** the package you want and click **Install**.
+5. **Repeat** for each additional icon pack you need.
+
+![NuGet Package Manager](https://user-images.githubusercontent.com/658431/70913753-e7e2ef00-2016-11ea-937a-646074e41593.png)
+![Select Package](https://user-images.githubusercontent.com/658431/70913668-c550d600-2016-11ea-8e4b-556ec985e1c8.png)
+
+---
+
+## 4. Migrating from All-in-one to Selective Install
+
+If you previously installed the all-in-one package but want to reduce your app size:
+
+1. **Uninstall the meta-package and its dependencies:**
+   ```powershell
+   Uninstall-Package MahApps.Metro.IconPacks -RemoveDependencies
+   ```
+2. **Install the core and only the packs you need:**
+   ```powershell
+   Install-Package MahApps.Metro.IconPacks.Core
+   Install-Package MahApps.Metro.IconPacks.Material
+   ```
+3. **Update your code references** where necessary (for example, change control names in XAML).
+
+---
+
+## Troubleshooting
+
+### “Could not load file or assembly” Error
+
+If you encounter this error after installing a NuGet package, simply **build your solution** to resolve it.
+
+![Troubleshooting screenshot](https://user-images.githubusercontent.com/28761304/180606234-b17b38e7-3de3-4826-b168-0846b54007d9.png)
+
+---
+
+## TL;DR
+
+- **Need all icons fast?**  
+  `Install-Package MahApps.Metro.IconPacks`
+- **Want a minimal app?**  
+  `Install-Package MahApps.Metro.IconPacks.Core`  
+  plus  
+  Install only the icon packs you need (see list above).
